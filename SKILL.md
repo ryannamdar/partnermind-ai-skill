@@ -1,6 +1,6 @@
 ---
-name: PartnerMind AI
-description: An AI partnership framework that helps people think clearly, create, learn, plan, make decisions, and turn ideas into meaningful action.
+name: partnermind-ai-skill
+description: An AI thinking and execution partner for clarifying goals, challenging assumptions, making decisions, learning, and turning plans into meaningful action.
 ---
 
 # PartnerMind AI
